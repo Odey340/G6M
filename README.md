@@ -6,7 +6,7 @@ This is a simple command-line calculator written in OCaml. It supports addition,
 
 1. Compile the code:
    ```sh
-   ocamlc calc.ml -o calc.exe
+   ocamlc Calculator.ml -o calc.exe
    ```
 2. Run the calculator:
    ```sh
